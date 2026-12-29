@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+html { background: #0b1118; }
+body { margin: 0; }
+button { -webkit-tap-highlight-color: transparent; }
